@@ -60,7 +60,7 @@
 		"openapi-typescript": "^7.13.0",
 		"pluralize": "^8.0.0",
 		"swagger2openapi": "^7.0.8",
-		"tsx": "^4.23.15",
+		"tsx": "^4.23.16",
 		"typedoc": "^0.28.20",
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.70.1"
